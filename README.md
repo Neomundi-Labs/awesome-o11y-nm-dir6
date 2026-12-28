@@ -309,7 +309,6 @@ Collect, filter and route data before it is stored.
 | [Axoflow](https://axoflow.com) | Security data pipeline from the creators of syslog-ng | 🔵 | [Blog](https://axoflow.com/blog) |
 | [Beats](https://www.elastic.co/beats) | Lightweight data shippers for Elasticsearch | 🟢 | [GitHub](https://github.com/elastic/beats) · [Blog](https://www.elastic.co/observability-labs/blog) |
 | [Bindplane](https://bindplane.com) | OpenTelemetry-native pipeline management, part of Dynatrace | 🔵 | [GitHub](https://github.com/observIQ/bindplane-otel-collector) · [Blog](https://bindplane.com/blog) |
-| [Conduktor](https://www.conduktor.io) | Management and monitoring for Apache Kafka | 🔵 | [Blog](https://www.conduktor.io/blog) |
 | [ControlTheory](https://www.controltheory.com) | Control layer that distills telemetry at the source | 🔵 | [Blog](https://www.controltheory.com/blog/) |
 | [Cribl Stream](https://cribl.io/products/stream/) | Vendor-neutral pipeline for routing and shaping telemetry | 🔵 | [Blog](https://cribl.io/blog/) |
 | [Databahn](https://www.databahn.ai) | AI-driven data pipeline for security and observability | 🔵 | [Blog](https://www.databahn.ai/blog) |
@@ -338,7 +337,6 @@ Turn telemetry into something readable.
 
 | Tool | Description | Type | Links |
 |---|---|:---:|---|
-| [Apache ECharts](https://echarts.apache.org) | Interactive charting library for the browser | 🟢 | [GitHub](https://github.com/apache/echarts) |
 | [Apache Superset](https://superset.apache.org) | Data exploration and dashboarding platform | 🟢 | [GitHub](https://github.com/apache/superset) · [Blog](https://preset.io/blog/) |
 | [Geckoboard](https://www.geckoboard.com) | Live KPI dashboards for teams | 🔵 | [Blog](https://www.geckoboard.com/blog/) |
 | [Grafana](https://grafana.com/oss/grafana/) | The most widely used dashboards for observability data | 🟢 | [GitHub](https://github.com/grafana/grafana) · [Blog](https://grafana.com/blog/) |
@@ -517,7 +515,6 @@ Functions, workflows, CI/CD and jobs.
 |---|---|:---:|---|
 | [Buildkite Test Engine](https://buildkite.com/platform/test-engine/) | Finds slow and flaky tests in CI | 🔵 | [Blog](https://buildkite.com/resources/blog/) |
 | [CICube](https://cicube.io) | GitHub Actions monitoring and optimization | 🔵 | [Blog](https://cicube.io/blog/) |
-| [Depot CI](https://depot.dev) | Fast builds and CI with detailed insights | 🔵 | [Blog](https://depot.dev/blog) |
 | [Powertools for AWS Lambda](https://aws.amazon.com/powertools-for-aws-lambda/) | Tracing, logging and metrics utilities for Lambda | 🟢 | [GitHub](https://github.com/aws-powertools/powertools-lambda-python) · [Blog](https://aws.amazon.com/blogs/compute/) |
 | [Sleuth](https://www.sleuth.io) | DORA metrics and engineering efficiency | 🔵 | [Blog](https://www.sleuth.io/post) |
 | [Trunk](https://trunk.io) | Flaky test detection and CI reliability | 🔵 | [Blog](https://trunk.io/blog) |
@@ -601,7 +598,6 @@ Understand and reduce cloud spend.
 | [Finout](https://www.finout.io) | Enterprise FinOps across cloud and SaaS | 🔵 | [Blog](https://www.finout.io/blog) |
 | [IBM Cloudability](https://www.ibm.com/products/cloudability) | Cloud financial management | 🔵 |  |
 | [IBM Turbonomic](https://www.ibm.com/products/turbonomic) | Automated resource and cost optimization for hybrid cloud | 🔵 |  |
-| [Infracost](https://www.infracost.io) | Cost estimates for infrastructure as code | 🟢 | [GitHub](https://github.com/infracost/infracost) · [Blog](https://www.infracost.io/blog/) |
 | [Kubecost](https://www.ibm.com/products/kubecost) | Kubernetes cost visibility, part of IBM | 🔵 |  |
 | [nOps](https://www.nops.io) | AWS cost visibility and commitment management | 🔵 | [Blog](https://www.nops.io/blog/) |
 | [OpenCost](https://opencost.io) | CNCF standard for Kubernetes cost monitoring | 🟢 | [GitHub](https://github.com/opencost/opencost) · [Blog](https://opencost.io/blog/) |
@@ -857,7 +853,6 @@ Investigate incidents and suggest fixes.
 | [Datadog Bits AI SRE](https://www.datadoghq.com/product/ai/bits-ai-sre/) | Autonomous alert investigation inside Datadog | 🔵 | [Blog](https://www.datadoghq.com/blog/ai/) |
 | [HolmesGPT](https://holmesgpt.dev) | CNCF agent for investigating cloud native incidents | 🟢 | [GitHub](https://github.com/HolmesGPT/holmesgpt) · [Blog](https://home.robusta.dev/blog) |
 | [K8sGPT](https://k8sgpt.ai) | Explains Kubernetes problems in plain language | 🟢 | [GitHub](https://github.com/k8sgpt-ai/k8sgpt) |
-| [kagent](https://kagent.dev) | Framework for running AI agents in Kubernetes | 🟢 | [GitHub](https://github.com/kagent-dev/kagent) · [Blog](https://kagent.dev/blog) |
 | [NeuBird](https://neubird.ai) | AI SRE for enterprise operations | 🔵 | [Blog](https://neubird.ai/blog/) |
 | [OpenSRE](https://github.com/Tracer-Cloud/opensre) | Open source toolkit for building AI SRE agents | 🟢 | [Blog](https://www.opensre.com/resources) |
 | [Resolve AI](https://resolve.ai) | AI agents for on-call and incident response | 🔵 | [Blog](https://resolve.ai/blog) |
