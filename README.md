@@ -401,6 +401,7 @@ Test availability before users notice.
 
 | Tool | Description | Type | Links |
 |---|---|:---:|---|
+| [12happy](https://www.12hpy.com) | Uptime and visual page monitoring with status pages | 🔵 | [Blog](https://www.12hpy.com/blog) |
 | [AlertBot](https://www.alertbot.com) | Website and web application monitoring | 🔵 | [Blog](https://www.alertbot.com/blog/) |
 | [Blackbox Exporter](https://github.com/prometheus/blackbox_exporter) | Prometheus probes for HTTP, DNS, TCP and ICMP | 🟢 | [Blog](https://prometheus.io/blog/) |
 | [Catchpoint](https://www.catchpoint.com) | Internet performance monitoring, now LogicMonitor | 🔵 | [Blog](https://www.logicmonitor.com/blog) |
